@@ -1,0 +1,26 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+
+# Testing
+.pytest_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# MLflow
+mlruns/
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+/.idea/

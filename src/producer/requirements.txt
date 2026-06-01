@@ -1,0 +1,6 @@
+confluent-kafka==2.4.0
+entsoe-py==0.8.0
+pandas==2.2.2
+numpy==1.26.4
+requests==2.32.3
+python-dotenv==1.0.1
